@@ -1,9 +1,15 @@
 package com.crisishelp.model;
 
+/**
+ * Статусы обращения в системе маршрутизации.
+ *
+ * @author CrisisHelp Team
+ * @version 2.0
+ */
 public enum AppealStatus {
-    ORDINARY,    // Обычное, срок 24 часа
-    CRITICAL,    // Критическое, срок 1 час
-    IN_PROGRESS, // В работе
-    ESCALATED,   // Эскалировано (просрочка >24ч)
-    CLOSED       // Закрыто
+    ORDINARY,
+    CRITICAL,
+    IN_PROGRESS,
+    ESCALATED,
+    CLOSED
 }
